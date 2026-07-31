@@ -6,7 +6,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sadikhasnat91&label=Profile%20views&color=0e75b6&style=flat" alt="sadikhasnat91" /> </p>
 
-- 🔭 I’m currently working on [Fitness Tracker App](https://github.com/sadikhasnat91/bazaar-brilliance)
+- 🔭 I’m currently working on [Bazar Brilliance](https://github.com/sadikhasnat91/bazaar-brilliance)
 
 - 🌱 I’m currently learning **Riverpod, Clean Architecture, Advanced Flutter UI**
 
